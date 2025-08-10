@@ -3,7 +3,7 @@
 This repository contains a clean, reproducible implementation of **Human Activity Recognition (HAR)** on the classic **UCI HAR** dataset using a family of recurrent neural networks: **SimpleRNN**, **GRU**, and **LSTM**.  
 The project compares 3 progressively improved variants for each architecture and reports test-set results.
 
-> Notebook: `HAR_Final (1).ipynb`
+> Notebook: `HAR_Final.ipynb`
 
 ## Overview
 - **Goal:** classify smartphone motion sequences into 6 activities: `WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING`.
